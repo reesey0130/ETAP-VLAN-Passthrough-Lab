@@ -2,7 +2,7 @@
 
 Prove that 802.1Q VLAN tags traverse Allen‑Bradley 1783‑ETAP modules transparently by trunking between two ports on a Cisco Stratix 5700 with ETAPs inline.
 
-> **Goal:** Show end‑to‑end connectivity per VLAN across the ETAP path, capture VLAN tags in Wireshark, and verify no errors on the trunk interfaces.
+> **Goal:** Show end‑to‑end connectivity per VLAN across the ETAP path and verify no errors on the trunk interfaces.
 
 ---
 
